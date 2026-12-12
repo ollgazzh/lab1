@@ -2,6 +2,6 @@
 
 int main()
 {
-    std::cout << "помогите" << std::endl;
+    std::cout << "ааааа" << std::endl;
     return 0;
 }
